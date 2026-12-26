@@ -1,10 +1,12 @@
-# [RenderMan Art Challenge](https://renderman.pixar.com/challenges)
+# [RenderMan Art Challenge](https://renderman.pixar.com/challenges) [2026 Diorama Drama](diorama-drama.md)
 
-## [2026 Diorama Drama](diorama-drama.md)
+## Result
+
+**Finalist**, listed as "Paper Soul" in the [official final results](https://renderman.pixar.com/news/renderman-diorama-drama-art-challenge-final-results). Final image: [`outputs/v003_chochin_lantern_cloud.png`](outputs/v003_chochin_lantern_cloud.png).
+
+My entry started from a dream: drifting like a piece of paper during a restless sleep. As a first-time RenderMan user, I worked with Claude Code, an AI coding agent, to script the whole Blender and RenderMan pipeline: converting the challenge assets, building the layout, writing the OSL shader that fractures the newspaper, and packaging the scene for cloud XPU rendering. I focused on the story, composition, and art direction. Feedback from the RenderMan team on Discord shaped the final image, from the old woman’s drooping pose to the black background and image format, and the cloud rendering let me finish in XPU on a laptop that couldn’t run it natively.
 
 ## Progress
-
-**Result: finalist**, listed as "Paper Soul" in the [official final results](https://renderman.pixar.com/news/renderman-diorama-drama-art-challenge-final-results). Final image: [`outputs/v003_chochin_lantern_cloud.png`](outputs/v003_chochin_lantern_cloud.png).
 
 Work in progress, also posted to the [RenderMan Discord thread](https://discord.com/channels/479703857883250698/1557180427838562304);
 the reasoning behind each step is in the ideation notes, [diorama-drama.md](diorama-drama.md).
